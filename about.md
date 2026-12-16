@@ -34,4 +34,5 @@ I'd rather record "initial access undetermined" than guess, and I'd rather prese
 ## Elsewhere on this site
 
 - [Everything I've worked on](/experience/), grouped by area
+- [LinkedIn](https://www.linkedin.com/in/lawrence-wilkins/)
 - [GitHub](https://github.com/xLawrenceJames)

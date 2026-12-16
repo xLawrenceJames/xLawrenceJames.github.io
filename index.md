@@ -74,4 +74,4 @@ layout: default
 </ul>
 
 <h2 class="section-title">Contact</h2>
-<p>The best way to reach me is through <a href="https://github.com/xLawrenceJames">GitHub</a>.</p>
+<p class="buttons"><a class="btn primary" href="https://www.linkedin.com/in/lawrence-wilkins/">LinkedIn</a> <a class="btn" href="https://github.com/xLawrenceJames">GitHub</a></p>
