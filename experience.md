@@ -7,7 +7,7 @@ summary: Everything I've worked on in security, grouped by area, one line each.
 
 # What I've done
 
-The [featured write-ups](/#work) go deep on a few pieces. This page is the breadth: the work I've done across the Microsoft security stack, one line each. Where there's a write-up, it's linked.
+The [write-ups](/#work) go into detail on a few pieces. This page lists the wider range of work I've done across the Microsoft security stack, one line each. Where there's a write-up, it's linked.
 
 ## Incident response and investigations
 
@@ -24,7 +24,7 @@ The [featured write-ups](/#work) go deep on a few pieces. This page is the bread
 - Handled lost and stolen devices, browser notification scams and "is this email safe?" requests from departments.
 - Wrote closure comment standards and an investigation notes template the team can reuse.
 
-## Detection engineering and KQL
+## Detections and KQL hunting
 
 - Built a detection for a self-hosted AI agent that kept renaming itself, separating "read about it" from "ran it". [Write-up](/work/renaming-ai-agent-detection/)
 - Hunted for the March 2026 axios npm compromise, and documented what endpoint data can and can't see. [Write-up](/work/npm-supply-chain-hunt/)
@@ -35,14 +35,14 @@ The [featured write-ups](/#work) go deep on a few pieces. This page is the bread
 
 ## Identity and access management (Entra ID)
 
-- Moved privileged Kubernetes cluster access onto access packages with owner approval, expiry and self-applying reviews. [Write-up](/work/cluster-access-packages/)
-- Required step-up MFA at PIM role activation using Conditional Access authentication context. [Write-up](/work/pim-step-up-mfa/)
+- Designed and piloted access packages for privileged Kubernetes cluster access, with owner approval, expiry and self-applying reviews. [Write-up](/work/cluster-access-packages/)
+- Set up step-up MFA at PIM role activation using Conditional Access authentication context. [Write-up](/work/pim-step-up-mfa/)
 - Automated access review "Deny" so it actually removes guests and third-party member accounts. [Write-up](/work/access-review-deny-automation/)
 - Designed access packages after an audit finding on access lifecycle, and a guest lifecycle that reviews, blocks and deletes automatically.
-- Designed a joiner, mover, leaver process without Lifecycle Workflows licences (Logic App and Automation runbook on a managed identity).
+- Worked through options for a joiner, mover, leaver process without Lifecycle Workflows licences, and a target design using a Logic App and an Automation runbook on a managed identity.
 - Found dynamic groups using `memberOf` ahead of Microsoft's retirement, before they silently stopped updating.
-- Closed Secure Score gaps on MFA for administrators and all users.
-- Built monthly access review history reporting, inactive account reports and licence clean-up for disabled accounts.
+- Worked through Secure Score gaps on MFA for administrators and all users.
+- Wrote queries and scripts for access review history, inactive accounts and licences left on disabled accounts.
 - Worked through passwordless rollout and the retirement of SMS and voice MFA.
 - Reviewed PIM assignments on Azure resources, and found which Conditional Access policy blocked a sign-in.
 
@@ -74,7 +74,7 @@ The [featured write-ups](/#work) go deep on a few pieces. This page is the bread
 
 ## Cloud security (Azure and containers)
 
-- Rolled out Falco runtime security on AKS and tuned it down to alerts worth reading. [Write-up](/work/falco-on-aks/)
+- Worked with DevOps to roll out Falco runtime security on AKS, and tuned the rules down to alerts worth reading. [Write-up](/work/falco-on-aks/)
 - Cut Sentinel cost by proving which tables were safe to move to the data lake tier. [Write-up](/work/sentinel-cost-data-lake/)
 - Found an ungoverned cloud account through a risk alert on a senior user.
 - Ran a post-migration security review of an Azure workload.
@@ -86,7 +86,7 @@ The [featured write-ups](/#work) go deep on a few pieces. This page is the bread
 ## Automation
 
 - Found and stopped a threat intel playbook that had failed silently for years. [Write-up](/work/silent-threat-intel-playbook/)
-- Built Power Automate flows for time-boxed access, licence clean-up, new group tracking and service-identity email. [Write-up](/work/power-automate-security-flows/)
+- Built small Power Automate flows (welcome emails from a service identity, new group tracking, approvals) and designed others for time-boxed access and licence clean-up. [Write-up](/work/power-automate-security-flows/)
 - Mapped out security automation use cases, including CVE alerts targeted at the software we actually run.
 
 ## Security operations and communication

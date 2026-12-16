@@ -6,16 +6,16 @@ permalink: /about/
 
 # About me
 
-I'm Lawrence, a cyber security analyst based in the UK. I work across the Microsoft security stack: Defender XDR, Sentinel, Entra ID, Intune, Purview and Defender for Cloud. My focus is detection engineering and automation, and I'm working towards detection engineering and cloud security roles.
+I'm Lawrence, a cyber security analyst based in the UK. I work across the Microsoft security stack: Defender XDR, Sentinel, Entra ID, Intune, Purview and Defender for Cloud. My work covers investigating alerts and incidents, identity and access in Entra ID, device management in Intune, patching and cloud security. I use KQL and automation to support that work, and I want to keep developing in detection and cloud security.
 
 ## From electrician to security
 
-Before security I spent 14 years as an electrician, the last part of it as a lead electrician running jobs. That shapes how I work more than you'd expect.
+Before security I spent 14 years as an electrician, finishing as a lead electrician. A lot of that carries over.
 
 - **Testing before trusting.** On site you don't assume a circuit is dead because the drawing says so. You prove it. In security that's checking what Defender actually enforces, not what the policy says it pushed, or checking a second inventory before calling something clean.
 - **Working to standards, and leaving a record.** Electrical work gets certified and inspected. I write my investigations and changes up the same way: what I found, what I did, and the evidence for it.
 - **Explaining technical things to people who aren't technical.** Customers wanted to know what was wrong and what it would cost, not the theory. Most of my security work ends in a short explanation for a manager, an owner or the whole company.
-- **Leading the job.** Running a site meant planning the work, coordinating trades and owning the result. Most of the projects here were driven through other teams who owned the platform.
+- **Working with other people's systems.** Most of the projects here went through other teams who owned the platform, so they depended on clear evidence and good working relationships, not on me having admin rights.
 
 ## How I work
 

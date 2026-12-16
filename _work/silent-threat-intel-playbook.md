@@ -24,7 +24,7 @@ During a routine review of Sentinel automation, I noticed a Logic App that impor
 
 ## Outcome
 
-The wasted spend stopped, a detection gap nobody knew about was surfaced, and I recommended failure alerting on playbooks and owner tags on automation resources so the next one gets noticed in days, not years.
+The wasted spend stopped, an unnoticed detection gap was surfaced, and I recommended failure alerting on playbooks and owner tags on automation resources so the next one gets noticed in days, not years.
 
 ## What I'd tell someone else
 

@@ -1,6 +1,6 @@
 ---
 title: "npm supply-chain hunt: what Defender can and can't tell you"
-category: Detection engineering
+category: Detections and hunting
 order: 2
 summary: When malicious versions of axios were published in March 2026, the obvious query returned nothing. Why that told us nothing, and what I ran instead.
 tools: [Defender for Endpoint, Defender Vulnerability Management, Advanced Hunting]

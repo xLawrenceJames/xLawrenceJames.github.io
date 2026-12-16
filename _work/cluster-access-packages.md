@@ -2,14 +2,14 @@
 title: Governing privileged cluster access with access packages
 category: Identity and endpoint
 order: 1
-summary: About 30 Entra groups controlled who could reach which Kubernetes cluster. I moved them onto access packages with owner approval, expiry and quarterly reviews that apply themselves.
+summary: About 30 Entra groups controlled who could reach which Kubernetes cluster. I designed and tested a move to access packages with owner approval, expiry and quarterly reviews that apply themselves.
 tools: [Entra ID Governance, Access packages, Access reviews, Microsoft Graph PowerShell, AKS]
 mitre: [T1078.004]
 ---
 
 ## The problem
 
-Access to each AKS cluster was controlled by a pair of Entra security groups, one for users and one for admins, about 30 groups in total. People were added by hand and stayed forever. The ask was quarterly access reviews per cluster, owned by the cluster owner, where the owner's decision is applied without the security team doing anything.
+Access to each AKS cluster was controlled by a pair of Entra security groups, one for users and one for admins, about 30 groups in total. The ask was quarterly access reviews per cluster, owned by the cluster owner, where the owner's decision is applied without the security team doing anything.
 
 ## What I did
 
@@ -36,7 +36,7 @@ Access to each AKS cluster was controlled by a pair of Entra security groups, on
 
 ## Outcome
 
-Every cluster's access now has a named owner, an approval trail, an expiry date and a review that enforces itself. Access requests go through My Access instead of a ticket to whoever has admin rights.
+A design, pilot and rollout plan that gives each cluster's access a named owner, an approval trail, an expiry date and a review that applies its own decisions.
 
 ## What I'd tell someone else
 

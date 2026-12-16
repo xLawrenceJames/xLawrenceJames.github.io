@@ -1,6 +1,6 @@
 ---
 title: Detecting a self-hosted AI agent that keeps changing its name
-category: Detection engineering
+category: Detections and hunting
 order: 1
 summary: A viral open-source AI agent rebranded twice in a few weeks. A detection that survives the next rename and tells "read about it" apart from "installed it".
 tools: [Defender for Endpoint, Advanced Hunting, Custom detection rules]
@@ -51,7 +51,7 @@ union
 
 ## Outcome
 
-The hunt went in as a daily custom detection rule, paired with Defender indicators blocking the domains. The same pattern now covers other shadow IT tools by swapping the name list.
+The hunt answered who had installed or run it, as opposed to who had just read about it. Once tuned, the plan is to save it as a daily custom detection rule and pair it with Defender indicators blocking the domains. The same approach works for other shadow IT tools by swapping the name list.
 
 ## What I'd tell someone else
 

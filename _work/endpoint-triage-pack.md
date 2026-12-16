@@ -1,6 +1,6 @@
 ---
 title: Endpoint compromise triage pack
-category: Detection engineering
+category: Detections and hunting
 order: 3
 summary: The queries I reach for first when a device might be compromised, in the order I run them. Built after an incident where I wrote most of them under pressure.
 tools: [Defender for Endpoint, Advanced Hunting, Sentinel]

@@ -2,7 +2,7 @@
 title: Small automations that save a security team hours
 category: Automation and cloud
 order: 5
-summary: A set of Power Automate flows for the jobs that kept falling through the gaps, built on service identities so they don't break when someone leaves.
+summary: Small Power Automate flows for repetitive admin jobs, and the patterns and mistakes I learned along the way.
 tools: [Power Automate, Microsoft Graph, SharePoint, Teams, Key Vault, Office Scripts]
 ---
 
@@ -10,11 +10,13 @@ tools: [Power Automate, Microsoft Graph, SharePoint, Teams, Key Vault, Office Sc
 
 A lot of security and IT admin work is small, repetitive and easy to forget: removing temporary access when it expires, noticing new groups, chasing licences left on leavers' accounts. None of it is hard. It just doesn't happen reliably when it depends on someone remembering.
 
-## What I built
+## What I built and designed
 
-**Time-boxed access.** Requests with a start and end date go into a SharePoint list. A daily flow adds the user to the group on the start date and removes them after the expiry date, writing *granted on* and *removed on* back to the list. The expiry date is the plan, the removed date is the proof. Each branch sits in a scope with a failure path that marks the row as an error and tells the team. Access packages are the proper long-term answer, but this was built in a day and closed the gap straight away.
+I've built several small flows: new-starter welcome emails, new group tracking, approval flows and security notifications. I've also designed a couple of others as ready-to-build patterns.
 
-**Licences on disabled accounts.** A daily flow queries Graph for disabled users still holding licences and posts one adaptive card to the security channel. It deliberately keeps no "already reported" state, so the same names appear every day until someone fixes them.
+**Time-boxed access (design).** Requests with a start and end date go into a SharePoint list. A daily flow adds the user to the group on the start date and removes them after the expiry date, writing *granted on* and *removed on* back to the list. The expiry date is the plan, the removed date is the proof. Each branch sits in a scope with a failure path that marks the row as an error and tells the team. Access packages are the proper long-term answer. This is a pragmatic option that can be built in a day.
+
+**Licences on disabled accounts (design).** A daily flow queries Graph for disabled users still holding licences and posts one adaptive card to the security channel. It deliberately keeps no "already reported" state, so the same names appear every day until someone fixes them.
 
 ```
 GET https://graph.microsoft.com/v1.0/users?$filter=accountEnabled eq false and assignedLicenses/$count ne 0
@@ -22,11 +24,11 @@ GET https://graph.microsoft.com/v1.0/users?$filter=accountEnabled eq false and a
 ConsistencyLevel: eventual
 ```
 
-**New group tracking.** A scheduled flow pulls groups created since the last run and posts them as a single batched Teams card, so new groups get an owner and the right access package before they sprawl.
+**New group tracking.** A scheduled flow pulls groups created since the last run and posts them as a single batched Teams card rather than one message per group, so new groups are visible to the team.
 
 **Emails from a service identity, not a person.** Welcome emails and notifications are sent through Graph by an app registration with only `Mail.Send`, restricted by an Exchange application access policy to one no-reply mailbox. The secret sits in Key Vault and the actions are marked secure so it never shows in run history.
 
-**Teams message to a To Do task**, and an Office Script that edits an emailed Excel report before passing it on, for a recurring manual job someone was doing every week.
+**Teams message to a To Do task**, and an Office Script pattern that edits an emailed Excel file before passing it on.
 
 ## Things that cost me time
 
@@ -39,7 +41,7 @@ ConsistencyLevel: eventual
 
 ## Outcome
 
-Temporary access is now removed on time with an audit trail, licences on leavers get cleaned up because the reminder doesn't stop, and new groups are visible the day they appear.
+A set of working flows and reusable patterns, and a list of the mistakes that cost me time so they don't cost anyone else the same.
 
 ## What I'd tell someone else
 
