@@ -6,7 +6,7 @@ permalink: /about/
 
 # About me
 
-I'm Law, a cyber security analyst based in the UK. I work across the Microsoft security stack: Defender XDR, Sentinel, Entra ID, Intune, Purview and Defender for Cloud. My focus is detection engineering and automation, and I'm working towards detection engineering and cloud security roles.
+I'm Lawrence, a cyber security analyst based in the UK. I work across the Microsoft security stack: Defender XDR, Sentinel, Entra ID, Intune, Purview and Defender for Cloud. My focus is detection engineering and automation, and I'm working towards detection engineering and cloud security roles.
 
 ## From electrician to security
 
@@ -30,7 +30,7 @@ I'd rather record "initial access undetermined" than guess, and I'd rather prese
 - A homelab for practice: an isolated attack network, Linux and Docker services, and detection on Windows VMs.
 - A [SOC training range](/work/soc-training-range/) I'm building, because the best way to understand an investigation is to design one.
 
-## The rest
+## Elsewhere on this site
 
 - [Everything I've worked on](/experience/), grouped by area
 - [GitHub](https://github.com/xLawrenceJames)
