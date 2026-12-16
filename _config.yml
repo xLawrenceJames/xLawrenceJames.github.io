@@ -1,0 +1,28 @@
+title: Security Portfolio
+description: Write-ups of investigations and day-to-day security work in the Microsoft security stack.
+url: "https://xlawrencejames.github.io"
+baseurl: ""
+lang: en-GB
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+
+collections:
+  work:
+    output: true
+    permalink: /work/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: work
+    values:
+      layout: piece
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
