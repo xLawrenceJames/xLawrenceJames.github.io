@@ -1,5 +1,5 @@
 ---
-title: Small automations that save a security team hours
+title: Power Automate flows for security admin
 category: Automation and cloud
 order: 5
 summary: Small Power Automate flows for repetitive admin jobs, and the patterns and mistakes I learned along the way.

@@ -5,6 +5,8 @@ order: 1
 summary: Two incidents where MFA looked satisfied but the attacker never did MFA. How I proved it was a replayed session, and the Conditional Access control I set up afterwards.
 tools: [Entra ID, Defender for Cloud Apps, Defender for Endpoint, Sentinel, Conditional Access]
 mitre: [T1557, T1539, T1550.004, T1530]
+featured: true
+featured_order: 1
 ---
 
 ## The problem

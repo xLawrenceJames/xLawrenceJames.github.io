@@ -7,6 +7,7 @@ layout: default
   <p class="lede">{{ page.summary }}</p>
   {% if page.tools %}<p class="tools">{% for t in page.tools %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
   {% if page.mitre %}<p class="tools"><span class="label">MITRE ATT&amp;CK</span> {% for m in page.mitre %}<span>{{ m }}</span>{% endfor %}</p>{% endif %}
+  {% if page.live_url %}<p><a class="btn primary" href="{{ page.live_url }}">Visit the live site</a></p>{% endif %}
   {{ content }}
   <p class="back"><a href="{{ '/' | relative_url }}#work">&larr; All work</a></p>
 </article>

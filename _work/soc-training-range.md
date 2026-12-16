@@ -1,8 +1,9 @@
 ---
-title: A SOC training range I'm building
+title: "Blueprint Analyst: a SOC training range I'm building"
 category: Side project
 order: 1
 summary: A browser-based practice environment that mimics a real analyst portal, with realistic incidents and a working KQL engine. Built because I remember how hard it was to learn investigation properly.
+live_url: https://blueprintanalyst.com
 tools: [JavaScript, Supabase, Postgres, Row-level security, AWS Amplify, Route 53]
 ---
 
@@ -12,7 +13,7 @@ When I started as an analyst, the hard part wasn't knowing what a process tree i
 
 ## What it is
 
-A browser-based range that looks and behaves like an XDR analyst portal: an incident queue, alert stories with process trees, device timelines, an action centre and a working KQL engine over the scenario's logs. You investigate a realistic incident end to end and have to classify it before you can close it, just like the real thing.
+[Blueprint Analyst](https://blueprintanalyst.com) is a browser-based range that looks and behaves like an XDR analyst portal: an incident queue, alert stories with process trees, device timelines, an action centre and a working KQL engine over the scenario's logs. You investigate a realistic incident end to end and have to classify it before you can close it, just like the real thing.
 
 - **Scenarios are data**: logs for each table, alerts and incidents, a brief, and a separate answer key. Three levels, from invoice-lure phishing with an infostealer up to AiTM, OAuth consent abuse, password spray and ransomware staging.
 - **Two modes**: guided, with hints and checkpoints, and real-world, with nothing.

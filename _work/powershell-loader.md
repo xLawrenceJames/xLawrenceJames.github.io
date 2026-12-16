@@ -5,6 +5,8 @@ order: 2
 summary: A medium-severity endpoint incident that turned out to be a live implant. Why I didn't wait for the antivirus scan, and the triage order I've used since.
 tools: [Defender for Endpoint, Advanced Hunting, Live Response, Intune]
 mitre: [T1059.001, T1027, T1055, T1037.001, T1204.004]
+featured: true
+featured_order: 2
 ---
 
 ## The problem

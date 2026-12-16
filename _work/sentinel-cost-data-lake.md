@@ -4,6 +4,8 @@ category: Automation and cloud
 order: 2
 summary: Moving unused tables to the data lake tier is easy. Proving they're unused is the actual work, and it changed the answer.
 tools: [Sentinel, Log Analytics, Data Collection Rules, Cost Management]
+featured: true
+featured_order: 6
 ---
 
 ## The problem

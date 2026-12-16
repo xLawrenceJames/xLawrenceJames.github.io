@@ -5,6 +5,8 @@ order: 4
 summary: Bringing runtime detection to Kubernetes clusters I didn't own, from one test node to every dev cluster, tuned down to alerts worth reading.
 tools: [Falco, Falcosidekick, AKS, kubectl, Defender for Containers, Teams]
 mitre: [T1059, T1610]
+featured: true
+featured_order: 3
 ---
 
 ## The problem

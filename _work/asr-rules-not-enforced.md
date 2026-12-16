@@ -5,6 +5,8 @@ order: 3
 summary: Intune said the attack surface reduction rules were applied everywhere. Secure Score said most devices were exposed. Secure Score was right.
 tools: [Intune, Defender for Endpoint, Defender Vulnerability Management, PowerShell, OMA-URI]
 mitre: [T1003.001, T1047, T1569.002]
+featured: true
+featured_order: 5
 ---
 
 ## The problem

@@ -74,7 +74,7 @@ The [write-ups](/#work) go into detail on a few pieces. This page lists the wide
 
 ## Cloud security (Azure and containers)
 
-- Worked with DevOps to roll out Falco runtime security on AKS, and tuned the rules down to alerts worth reading. [Write-up](/work/falco-on-aks/)
+- Rolled out Falco runtime security across the dev AKS clusters with DevOps, tuned the rules down to alerts worth reading, with production next. [Write-up](/work/falco-on-aks/)
 - Cut Sentinel cost by proving which tables were safe to move to the data lake tier. [Write-up](/work/sentinel-cost-data-lake/)
 - Found an ungoverned cloud account through a risk alert on a senior user.
 - Ran a post-migration security review of an Azure workload.
@@ -98,7 +98,7 @@ The [write-ups](/#work) go into detail on a few pieces. This page lists the wide
 
 ## Learning and personal projects
 
-- Building a [browser-based SOC training range](/work/soc-training-range/) with a working KQL engine.
+- Building [Blueprint Analyst](https://blueprintanalyst.com), a browser-based SOC training range with a working KQL engine. [Write-up](/work/soc-training-range/)
 - A homelab for hands-on practice: hypervisors, an isolated attack network, Linux and Docker services, and home network hardening.
 - Working towards SC-200, then AZ-500. CompTIA Security+ done.
 - Learning to build AI agents, with the aim of automating my daily threat and news sweep.

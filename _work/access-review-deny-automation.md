@@ -5,6 +5,8 @@ order: 3
 summary: Entra access reviews can block and delete guests on deny, but not member accounts. A runbook that closes the gap for third-party staff without ever touching an employee.
 tools: [Entra ID Governance, Azure Automation, Microsoft Graph, PowerShell, Managed identity]
 mitre: [T1078]
+featured: true
+featured_order: 4
 ---
 
 ## The problem

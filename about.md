@@ -6,7 +6,7 @@ permalink: /about/
 
 # About me
 
-I'm Lawrence, a cyber security analyst based in the UK. I work across the Microsoft security stack: Defender XDR, Sentinel, Entra ID, Intune, Purview and Defender for Cloud. My work covers investigating alerts and incidents, identity and access in Entra ID, device management in Intune, patching and cloud security. I use KQL and automation to support that work, and I want to keep developing in detection and cloud security.
+I'm Lawrence, a cyber security analyst based in the UK with over three years in security, working across the Microsoft security stack: Defender XDR, Sentinel, Entra ID, Intune, Purview and Defender for Cloud. My work covers incident investigation, KQL hunting and detections, identity and access, device management and patching, and cloud and container security. I automate the repetitive parts with Power Automate, Logic Apps and runbooks. Next I want to go further into detection and cloud security.
 
 ## From electrician to security
 
@@ -23,12 +23,13 @@ Before I open a single log, I write down what the alert is claiming, what normal
 
 I'd rather record "initial access undetermined" than guess, and I'd rather present a smaller number that holds than a big one that doesn't.
 
-## What I'm learning
+## What I'm working on now
 
-- **SC-200** first, then **AZ-500**. CompTIA Security+ done.
+- Falco runtime security: running across the dev AKS clusters, with production next.
+- **SC-200**, then **AZ-500**. CompTIA Security+ certified.
 - Building AI agents, with the aim of automating my daily threat and news sweep.
 - A homelab for practice: an isolated attack network, Linux and Docker services, and detection on Windows VMs.
-- A [SOC training range](/work/soc-training-range/) I'm building, because the best way to understand an investigation is to design one.
+- [Blueprint Analyst](https://blueprintanalyst.com), a SOC training range I'm building, because the best way to understand an investigation is to design one. [Write-up](/work/soc-training-range/)
 
 ## Elsewhere on this site
 
