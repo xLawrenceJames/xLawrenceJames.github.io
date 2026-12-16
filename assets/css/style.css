@@ -3,7 +3,7 @@
   --text: #1f2328;
   --muted: #59636e;
   --line: #d1d9e0;
-  --accent: #0b5cad;
+  --accent: #c2410c;
   --code-bg: #f6f8fa;
   --tag-bg: #eef3f8;
 }
@@ -13,7 +13,7 @@
     --text: #e6edf3;
     --muted: #9198a1;
     --line: #30363d;
-    --accent: #58a6ff;
+    --accent: #fb923c;
     --code-bg: #161b22;
     --tag-bg: #1c2733;
   }
@@ -94,4 +94,4 @@ ul.compact li { margin: 3px 0; }
 @media (max-width: 600px) { .cards-grid { grid-template-columns: 1fr; } .skills strong { display: block; } }
 .skills p { display: grid; grid-template-columns: 180px 1fr; gap: 12px; }
 @media (max-width: 600px) { .skills p { grid-template-columns: 1fr; gap: 2px; } }
-main { max-width: 860px; }
+main, .site-header, .site-footer { max-width: 860px; }
