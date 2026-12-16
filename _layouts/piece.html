@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="piece">
+  <p class="eyebrow">{{ page.category }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.summary }}</p>
+  {% if page.tools %}<p class="tools">{% for t in page.tools %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+  {% if page.mitre %}<p class="tools"><span class="label">MITRE ATT&amp;CK</span> {% for m in page.mitre %}<span>{{ m }}</span>{% endfor %}</p>{% endif %}
+  {{ content }}
+  <p class="back"><a href="{{ '/' | relative_url }}#work">&larr; All work</a></p>
+</article>
